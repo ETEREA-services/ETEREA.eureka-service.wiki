@@ -2,8 +2,8 @@
 ## Resumen de Issues
 ### Issues por Estado
 - **Total:** 30
-- **Abiertos:** 1
-- **Cerrados:** 29
+- **Abiertos:** 0
+- **Cerrados:** 30
 
 ### Issues por Etiqueta
 

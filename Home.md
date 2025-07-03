@@ -1,6 +1,15 @@
-# 📋 Eterea Eureka Service - Wiki del Proyecto
-Bienvenido a la wiki del proyecto. Esta documentación se genera y actualiza automáticamente.
-- [[Estado del Proyecto]]
-- [[Pull Requests]]
-## 🎯 Milestones
-- **[Keep dependencies updated](https://github.com/ETEREA-services/ETEREA.eureka-service/milestone/1)**
+# 📋 Wiki del Proyecto Eterea Eureka Service
+
+Esta wiki sirve como un portal de acceso rápido a los recursos más importantes del proyecto.
+
+Toda la **documentación detallada, interactiva y actualizada** se encuentra en nuestro sitio de **GitHub Pages**.
+
+## ➡️ [Acceder a la Documentación Principal](https://eterea.github.io/eureka-service/)
+
+---
+
+### Accesos Directos a GitHub
+
+*   **[Issues](https://github.com/ETEREA-services/ETEREA.eureka-service/issues)**: Ver todos los issues, abiertos y cerrados.
+*   **[Pull Requests](https://github.com/ETEREA-services/ETEREA.eureka-service/pulls)**: Ver todos los Pull Requests.
+*   **[Milestones](https://github.com/ETEREA-services/ETEREA.eureka-service/milestones)**: Ver el progreso de los hitos del proyecto.

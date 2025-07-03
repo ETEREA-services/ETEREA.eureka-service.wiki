@@ -1,9 +1,9 @@
 # Estado del Proyecto
 ## Resumen de Issues
 ### Issues por Estado
-- **Total:** 34
+- **Total:** 35
 - **Abiertos:** 0
-- **Cerrados:** 34
+- **Cerrados:** 35
 
 ### Issues por Etiqueta
 

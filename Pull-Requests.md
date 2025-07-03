@@ -1,5 +1,9 @@
 # Pull Requests
 Listado de Pull Requests abiertos y cerrados.
+### [#35 - feat(docs): añade diagramas de secuencia y estado a la documentación](https://github.com/ETEREA-services/ETEREA.eureka-service/pull/35)
+- **Estado:** closed
+- **Autor:** dqmdz
+
 ### [#34 - fix(docs): corrige el enlace roto de la wiki a la página de estado](https://github.com/ETEREA-services/ETEREA.eureka-service/pull/34)
 - **Estado:** closed
 - **Autor:** dqmdz

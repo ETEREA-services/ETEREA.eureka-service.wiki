@@ -1,19 +1,13 @@
-# Eterea Core Service
+# 📋 Eterea Eureka Service - Wiki del Proyecto
+Bienvenido a la wiki del proyecto. Esta documentación se genera y actualiza automáticamente.
+## 📊 Estado del Proyecto
+Última actualización: $(date '+%Y-%m-%d %H:%M:%S')
+## 🎯 Milestones
+### Keep dependencies updated
 
-Bienvenido a la Wiki del Servicio Core de Eterea.
 
-## Propósito
 
-El Servicio Core es el componente central para la gestión financiera y contable, proporcionando funcionalidades esenciales como:
+**Fecha límite:** No definida
 
-- Gestión de transferencias entre negocios
-- Control de movimientos contables y valores
-- Administración de cotizaciones de monedas
-- Gestión de artículos y rubros
-- Integración con otros servicios del sistema
+---
 
-## Navegación Rápida
-
-- [[Milestones]]
-- [[Issues-Activos]]
-- [[Issues-Cerrados]]
